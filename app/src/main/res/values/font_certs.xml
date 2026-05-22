@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYD
+            VQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5j
+            aXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEMMAoGA1UECxMDRW5nMQwwCgYDVQQL
+            EwNhbmQxJTAjBgNVBAMTHEdvb2dsZSBBbmRyb2lkIERldmVsb3BlciBGb250czAe
+            Fw0xNjA3MTMxNzUzMzdaFw0yNjA3MTExNzUzMzdaMIGUMQswCQYDVQQGEwJVUzET
+            MBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEG
+            A1UEChMKR29vZ2xlIEluYzEMMAoGA1UECxMDRW5nMQwwCgYDVQQLEwNhbmQxJTAj
+            BgNVBAMTHEdvb2dsZSBBbmRyb2lkIERldmVsb3BlciBGb250czCCASIwDQYJKoZI
+            hvcNAQEBBQADggEPADCCAQoCggEBAKZ5dQ3Xik3F8yM4FGBG9nZU5c3G2G27Fmpj
+            a0jgPrMnHg+M8vbVqOHBv7xMMFBxFwxJj4d2IM0IoxvdvO3KRaP0wvW8A7Jb0GXN
+            q7qRDZ8bfwCR3p1fqkRJmxKTuK4P+6Y1I5YJmf4Ua+RA/7xMyCxd11Y8fxBcJSPG
+            H5Dk5wWR8XAQM3K5z5aJFkxp9mhk2X9y5qfFx3m8F1JhCz5P0BQLE9fJ0ZEjLGa3
+            0w2hxGQ0M1dH+A4D0BrqQZ9O0CiBHqdl3+gJZibEeCEIKN9HQAJ29t+hP1cqHXo5
+            8QFTAkR3p9kiqSA5kM7AKKjLdoq0TcBLy3yxSTu4GmkCAwEAAaOB4TCB3jAdBgNV
+            HQ4EFgQUhHx6hYmP6KH8VlLe2wFOWxEMPlAwgasGA1UdIwSBozCBoIAUhHx6hYmP
+            6KH8VlLe2wFOWxEMPlChgZikgZUwgZIxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpD
+            YWxpZm9ybmlhMRYwFAYDVQQHEw1TYW4gRnJhbmNpc2NvMRMwEQYDVQQKEwpHb29n
+            bGUgSW5jMQwwCgYDVQQLEwNFbmcxDDAKBgNVBAsTA2FuZDElMCMGA1UEAxMcR29v
+            Z2xlIEFuZHJvaWQgRGV2ZWxvcGVyIEZvbnRzggkA1YW4bH3TjnQwDAYDVR0TBAU
+            wAwEB/zANBgkqhkiG9w0BAQQFAAOCAQEABiQvGYGXw1wM0P7xPH79mX9r5/rOLHam
+            JqTlHCcWf5H1MCVFe2qjz4y19AQDN/6F3H4L2QN8OdPAFzK2cKoEZVF2yYmFKHo7
+            kNk1F2nmNJSVKMMbIh7ISPfNaLTMUQrN4MbA5vfZFibXA+ADQVkCIZ52Y1x+WYLP
+            2LF4IqGTe62l5N8W2MXk4wh/SGOP3tNBK7JD6vqXY9C4hGIqJpJqYQFhh3VQXy1M
+            RMO2d44LjIbQIPbK2pPcwEL01tJTYwQ==
+        </item>
+    </string-array>
+
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4G
+            A1UEAxMHQW5kcm9pZDAeFw0xMjA2MDcxMzAwMzZaFw0zNTA2MDExMzAwMzZaMHQx
+            CzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3Vu
+            dGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9p
+            ZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgC
+            ggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvttMlikZuZoDqYhm48vDTF5e3FwB
+            8gvQ47M0nXSSGl+nWO8VgdBpIkfHGU1gG7y3o3WfDPK8rKF2s/lJGIIWJ5pB9CQi
+            MDXliQJFZpI9iKBZzl5EPE83x+eDIVUYEWlZr5wCkF4qpMPKz6TKQH3w8XWZXCEq
+            Jqm7l1Cjq5LIYJ8G8wj6jVfbhkB/b3hfSIYDekAIqvTlRs3eXyg9QTBLvJQ0vJR7
+            3cA2vb/LF2TgZRJJqBQ3yA7jUSl8M/EpD5m0pJrjfTEhAJXCDFIE5P0HyE6UocagH
+            r1KosCAgEAo4HjMIHgMB0GA1UdDgQWBBTooRpNnByExbR0/QGgL9a/EiE9QzCBsAYD
+            VR0jBIGoMIGlgBTooRpNnByExbR0/QGgL9a/EiE9Q6F4pHYwdDELMAkGA1UEBhMCVVMx
+            EzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNV
+            BAoTC0dvb2dsZSBJbmMuMRAwDgYDVQQLEwdBbmRyb2lkMRAwDgYDVQQDEwdBbmRyb2lk
+            ggkAwbX8oCRoN6IwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQQFAAOCAQEAxFqC3gHN
+            OV3mGUG2yiOq81xPFKhWL5ZkIuYqIbpK+C3S0P4h2h0KO2jJ1/n1T8y58a3csmv84BK
+            Xs9AMTOTIRXNmw/DJlZNSi2Iz/SKV0l7tEJFmW5XCDfxLVgxrTNbIi1hV7BDYpHiUOYL
+            tKO8N7HQBZ0uXq9GdE+JJGMWIkjT4tRd0EFVNF6hmvp4QL4JjBWkMM1jqDpCAvWQ8S6
+            TZZAZ7f7U9B9hZHtM9kJXtxTt1YaF6T6VhWrqOr4HS8CpJo8kXJJOQCfxKH+3nq3GGdM
+            iH/VVJ7bKPfKREq2T9h/5q22hvwVZ5t0r5hXNH1bsYWkNe1I9DGTZA==
+        </item>
+    </string-array>
+</resources>
